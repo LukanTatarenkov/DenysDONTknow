@@ -1,0 +1,1 @@
+print("I love 8_Б class")
